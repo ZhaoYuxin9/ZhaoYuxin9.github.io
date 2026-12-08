@@ -20,10 +20,10 @@ My research focuses on human–robot interaction, social robotics, and LLM-based
 <div class="publications">
   <article>
     <div>
-      <div class="pub-badges"><span class="badge">HRI 2027</span><span class="badge badge--status">Under Review</span></div>
-      <h3>Manuscript under review</h3>
-      <p>First and corresponding author</p>
-      <p class="education-detail">Submitted to the ACM/IEEE International Conference on Human–Robot Interaction (<em>HRI 2027</em>).</p>
+      <div class="pub-badges"><span class="badge">HRI 2027</span></div>
+      <h3>Make You Funny: A Humor Support System for Telepresence Robots</h3>
+      <p><strong>Yuxin Zhao</strong>, Kanae Kochigami, Jani Even, Stela Hanbyeol Seo, Satoru Satake, Takayuki Kanda</p>
+      <p class="education-detail"><em>ACM/IEEE International Conference on Human–Robot Interaction (HRI 2027)</em></p>
     </div>
   </article>
   <article>
